@@ -2,7 +2,7 @@
   "id": "default-token-vision",
   "title": "Default Token Vision",
   "description": "Sets default Token Vision and Fog Exploration values for newly created scenes, so new scenes are visible to players right away.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "authors": [
     {
       "name": "Jukka Turunen",
@@ -11,7 +11,7 @@
   ],
   "compatibility": {
     "minimum": "12",
-    "verified": "13",
+    "verified": "14",
     "maximum": "14"
   },
   "esmodules": [
