@@ -1,0 +1,19 @@
+{
+  "DEFAULT_TOKEN_VISION": {
+    "Settings": {
+      "tokenVision": {
+        "Name": "Default Token Vision for new scenes",
+        "Hint": "Token Vision value given to newly created scenes. Imported or duplicated scenes keep their own value."
+      },
+      "fogExploration": {
+        "Name": "Default Fog Exploration for new scenes",
+        "Hint": "Fog Exploration value given to newly created scenes. Imported or duplicated scenes keep their own value."
+      }
+    },
+    "Choices": {
+      "disabled": "Off",
+      "enabled": "On",
+      "unchanged": "Foundry default (do not change)"
+    }
+  }
+}

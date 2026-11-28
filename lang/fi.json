@@ -1,0 +1,19 @@
+{
+  "DEFAULT_TOKEN_VISION": {
+    "Settings": {
+      "tokenVision": {
+        "Name": "Token Vision -oletus uusille sceneille",
+        "Hint": "Token Vision -arvo, joka annetaan uusille sceneille. Tuodut ja kopioidut scenet pitävät oman arvonsa."
+      },
+      "fogExploration": {
+        "Name": "Fog Exploration -oletus uusille sceneille",
+        "Hint": "Fog Exploration -arvo, joka annetaan uusille sceneille. Tuodut ja kopioidut scenet pitävät oman arvonsa."
+      }
+    },
+    "Choices": {
+      "disabled": "Pois",
+      "enabled": "Päällä",
+      "unchanged": "Foundryn oletus (ei muutosta)"
+    }
+  }
+}
