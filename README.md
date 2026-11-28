@@ -18,3 +18,7 @@ Manifest URL:
 ```
 https://github.com/jukkaturunen/default-token-vision/releases/latest/download/module.json
 ```
+
+## Making a release
+
+Bump `version` in `module.json` and push to `main`. The Release workflow creates the `v<version>` tag and a GitHub release with `module.json` and `module.zip`. Pushing a `v*` tag by hand also works.
