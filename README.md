@@ -6,8 +6,8 @@ Foundry turns Token Vision on for every new scene, so a GM who forgets to switch
 
 ## Settings (world)
 
-- **Default Token Vision for new scenes**: Off, On, or Foundry default (default).
-- **Default Fog Exploration for new scenes**: Off, On, or Foundry default (default).
+- **Default Token Vision**: On (default) or Off.
+- **Default Fog Exploration**: None, Individual (default) or Shared. Shared exists only in Foundry v14 and later; in v12 and v13, None turns Fog Exploration off and Individual turns it on.
 
 Only scenes created without an explicit value are affected. Scenes imported from compendiums, duplicated, or created by other modules with their own values keep them. Existing scenes are never changed.
 
